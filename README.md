@@ -32,7 +32,7 @@
 ### 📫 Contacto
 
 - 💼 **LinkedIn:** https://www.linkedin.com/in/sim%C3%B3n-veiga/
-- 📍 **Ubicación:** Buenos Aires, Argentina## Hi there 👋
+- 📍 **Ubicación:** Buenos Aires, Argentina## 
 
 <!--
 **Saimoon99/Saimoon99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
